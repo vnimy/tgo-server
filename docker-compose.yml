@@ -1,0 +1,13 @@
+version: "3"
+
+services:
+  server:
+    image: ccr.ccs.tencentyun.com/vnimy/tgo-server:latest
+    container_name: tgo-server
+    restart: always
+    ports:
+      - "30123:3000"
+    volumes:
+      - ./saves:/usr/src/app/saves
+    environment:
+      - PORT=3000
